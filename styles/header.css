@@ -1,0 +1,15 @@
+.vs-code-logo{
+    width: 30px;
+    height: 30px;
+}
+
+.header{
+    display: flex;
+    justify-content:left;
+}
+
+.navbar-logo{
+    display: flex;
+    margin-right: 20px;
+    margin-left: 50px;
+}
