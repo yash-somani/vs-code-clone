@@ -1,15 +1,42 @@
+body{
+    background-color: #0D1117;
+    color: white;
+}
+
 .vs-code-logo{
-    width: 30px;
-    height: 30px;
+    width: 25px;
+    height: 25px;
+    margin-right: 20px;
+}
+
+.visual-studio-code{
+    margin-right: 50px;
 }
 
 .header{
     display: flex;
-    justify-content:left;
+    align-items: center;
+    padding-left: 100px;
+    padding-top: 15px;
+
 }
 
 .navbar-logo{
     display: flex;
+    justify-content: center;
+    align-items: center;
     margin-right: 20px;
     margin-left: 50px;
+}
+
+
+.navbar-left{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 220px;
+}
+
+.navbar-left-items{
+    display: flex;
+    padding-right: 20px;
 }
