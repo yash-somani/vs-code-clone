@@ -42,7 +42,52 @@ body{
 }
 
 .hero{
-    display: flex ;
-    justify-content: center;
+    display: flex;
+    flex-direction: column;
     padding-top: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-para{
+    margin-bottom: 100px;
+}
+
+.hero-link{
+    display: block;
+}
+
+.copilot-image{
+    display: block;
+}
+
+.copilot-ss{
+    height: 639px;
+    width: 1080px;
+}
+
+.three-col-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.each-col{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    height: 400px;
+    width: 400px;
+}
+
+.col-image{
+    height: 200px;
+}
+
+.copilot-banner{
+    display: block;
+    flex-direction: row;
 }
