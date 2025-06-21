@@ -112,7 +112,7 @@ body{
     width: 500px;
 }
 
-.agent-mode{
+.agent-mode, .customizable, .code-anywhere{
     display: flex;
     flex-direction: row;
     margin-top: 100px;
@@ -120,7 +120,7 @@ body{
     align-items: center;
 }
 
-.agent-mode-left{
+.agent-mode-left, .customizable-left, .code-anywhere-left{
     display: flex;
     flex-direction: column;
     width: 400px;
@@ -129,4 +129,116 @@ body{
 
 .agent-mode-image{
     height: 550px;
+}
+
+.extension, .language{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    gap: 50px;
+    margin-bottom: 150px;
+}
+
+.extension-left, .language-left{
+    width: 400px;
+}
+
+.extension-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 900px;
+}
+
+.card {
+      background-color: #161b22;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      transition: transform 0.2s;
+}
+
+.extension-link{
+    text-align: center;
+}
+
+.language-container{
+    display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1200px;
+}
+
+.language-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.customizable-right-image, .code-anywhere-right-image{
+    height: 450px;
+}
+
+.tagline{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.tagline-para{
+    width: 379px;
+}
+
+.features-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    margin-top: 100px;
+}
+
+.social{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.social-media-apps{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.social-media-image{
+    height: 25px;
+}
+
+.policy{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-top: 50px;
+    justify-content: center;
+    margin-bottom: 100px;
 }
