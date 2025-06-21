@@ -88,6 +88,45 @@ body{
 }
 
 .copilot-banner{
-    display: block;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-image: url('https://code.visualstudio.com/assets/home/copilot-free-banner-bg-dark.webp');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    color: white;
+    margin: 20px auto;
+    max-width: 1000px;
+    height: 200px;
+}
+
+.banner-left{
+    width: 600px;
+}
+
+.banner-right{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+}
+
+.agent-mode{
+    display: flex;
     flex-direction: row;
+    margin-top: 100px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.agent-mode-left{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    padding: 0 40px;
+}
+
+.agent-mode-image{
+    height: 550px;
 }
