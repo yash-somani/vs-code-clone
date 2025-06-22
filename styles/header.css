@@ -1,6 +1,39 @@
 body{
     background-color: #0D1117;
     color: white;
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;
+}
+
+ .bulb{
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    width: 32px;
+    border-radius: 4px;
+    margin-right: 4px;
+    background-color: #0D1117;
+    border: none;
+    cursor: pointer;
+ }
+
+.search-form{
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 5px 12px 5px 36px;
+    height: unset;
+    border-radius: 4px;
+    color: #9ba3b4;
+    transition: opacity .08s ease-in;
+}
+
+.download-button{
+    color: #fff;
+    background-color: #037fde;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 100%;
+    padding: 8px 16px;
+    border-radius: 4px;
 }
 
 .vs-code-logo{
@@ -11,6 +44,9 @@ body{
 
 .visual-studio-code{
     margin-right: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #c3d0e5;
 }
 
 .header{
@@ -18,7 +54,7 @@ body{
     align-items: center;
     padding-left: 100px;
     padding-top: 15px;
-
+    font-size: 16px;
 }
 
 .navbar-logo{
@@ -33,7 +69,9 @@ body{
 .navbar-left{
     display: flex;
     justify-content: space-between;
-    margin-right: 220px;
+    margin-right: 150px;
+    color: #b5bac2;
+    font-weight: 500;
 }
 
 .navbar-left-items{
@@ -44,13 +82,33 @@ body{
 .hero{
     display: flex;
     flex-direction: column;
-    padding-top: 150px;
+    padding-top: 50px;
     justify-content: center;
     align-items: center;
 }
 
+
+.hero-header{
+    font-size: 72px;
+    height: 50px;
+}
+
+.hero-div{
+    justify-content: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+    color: #c3d0e5;
+}
+
 .hero-para{
     margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero-link{
