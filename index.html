@@ -9,28 +9,33 @@
 <body>
     <div class="main">
         <div class="header">
-            <div class="navbar-logo">
-                <img class="vs-code-logo" src="media/Visual_Studio_Code_icon.svg.png">
-                <div class="visual-studio-code">Visual Studio Code</div>
-            </div>
-            <div class="navbar-left">
-                <div class="navbar-left-items">Docs</div>
-                <div class="navbar-left-items">Updates</div>
-                <div class="navbar-left-items">Blog</div>
-                <div class="navbar-left-items">API</div>
-                <div class="navbar-left-items">Extensions</div>
-                <div class="navbar-left-items">FAQ</div>
-                <div class="navbar-left-items">GitHub Copilot</div>
-                <div class="navbar-left-items">MCP</div>
-            </div>
-            <div class="navbar-right">
-                <button class="bulb">
-                    <img src="media/theme-light.svg">
-                </button>
-                <input placeholder="Search Docs" class="search-form" type="search">
-                <button class="download-button">Download</button>
+            <div class="header-container">
+                <div class="navbar-logo">
+                    <img class="vs-code-logo" src="media/Visual_Studio_Code_icon.svg.png">
+                    <div class="visual-studio-code">Visual Studio Code</div>
+                </div>
+                
+                <div class="navbar-left">
+                    <div class="navbar-left-items">Docs</div>
+                    <div class="navbar-left-items">Updates</div>
+                    <div class="navbar-left-items">Blog</div>
+                    <div class="navbar-left-items">API</div>
+                    <div class="navbar-left-items">Extensions</div>
+                    <div class="navbar-left-items">FAQ</div>
+                    <div class="navbar-left-items">GitHub Copilot</div>
+                    <div class="navbar-left-items">MCP</div>
+                </div>
+                
+                <div class="navbar-right">
+                    <button class="bulb">
+                        <img src="media/theme-light.svg">
+                    </button>
+                    <input placeholder="Search Docs" class="search-form" type="search">
+                    <button class="download-button">Download</button>
+                </div>
             </div>
         </div>
+
         <div class="hero">
             <div class="hero-para">
                 <div class="hero-div">
@@ -203,52 +208,52 @@
             <div class="language-right">
                 <div class="language-container">
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img class="language-image" src="media/language-js.png">
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="language-card">
+                        <img src="media/language-ts.png">
+                        <p>TypeScript</p>
+                    </div>
+                    <div class="language-card">
+                        <img src="media/language-python.png">
+                        <p>Python</p>
+                    </div>
+                    <div class="language-card">
+                        <img src="media/language-cs.png">
+                        <p>C#</p>
                     </div>
                     <div class="language-card">
                         <img src="media/language-cpp.png">
                         <p>C++</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-html.png">
+                        <p>HTML</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-java.png">
+                        <p>Java</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-json.png">
+                        <p>JSON</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-php.png">
+                        <p>PHP</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-markdown.png">
+                        <p>Markdown</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-powershell.png">
+                        <p>Powershell</p>
                     </div>
                     <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
-                    </div>
-                    <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
-                    </div>
-                    <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
-                    </div>
-                    <div class="language-card">
-                        <img src="media/language-cpp.png">
-                        <p>C++</p>
+                        <img src="media/language-yaml.png">
+                        <p>YAML</p>
                     </div>
                 </div>
             </div>
@@ -283,64 +288,73 @@
         <div class="features-container">
             <div class="features-card">
                 <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
+                <h3>Integrated terminal</h3>
                 <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
-            </div>
+                </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-debug.svg" alt="Run code icon" />
+                <h3>Run code</h3>
+                <p>Run and debug your code without leaving your editor.</p>
             </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-version-control.svg" alt="Version control icon" />
+                <h3>Version control</h3>
+                <p>Built-in support for git and many other source control providers.</p>
             </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-build-tasks.svg" alt="Build tasks icon" />
+                <h3>Build tasks</h3>
+                <p>Run tools and analyze their results from within VS Code.</p>
             </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-local-history.svg" alt="Local history icon" />
+                <h3>Local history</h3>
+                <p>Never lose your changes with automatically tracked local history.</p>
             </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-themes.svg" alt="Themes icon" />
+                <h3>Themes</h3>
+                <p>Your theme is an extension of your personality. Add some flair to your editor and add your touch.</p>
             </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-accessibility.svg" alt="Accessibility icon" />
+                <h3>Accessibility</h3>
+                <p>Optimized experience for screen readers, high contrast themes, and keyboard-only navigation.</p>
             </div>
+
             <div class="features-card">
-                <img src="media/codicon-terminal.svg">
-                <h3>Integrated Terminal</h3>
-                <p>Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.</p>
+                <img src="media/codicon-web.svg" alt="Web support icon" />
+                <h3>Web support</h3>
+                <p>Whether you are on your phone, tablet, or desktop, you can access your code from anywhere.</p>
             </div>
+
         </div>
         <div class="footer">
-            <div class="social">
-                <div class="social-media-apps">
-                    <img class="social-media-image" src="media/x-icon.svg">
-                    <img class="social-media-image" src="media/x-icon.svg">
-                    <img class="social-media-image" src="media/x-icon.svg">
-                </div>
-                <div class="microsoft">
-                    <img class="social-media-image" src="media/x-icon.svg">
+            <div class="footer-inner">
+                <div class="social">
+                    <div class="social-media-apps">
+                        <img class="social-media-image" src="media/x-icon.svg">
+                        <img class="social-media-image" src="media/github-icon.svg">
+                        <img class="social-media-image" src="media/youtube-icon.svg">
+                    </div>
+                    <div class="microsoft">
+                        <img class="social-media-image" src="media/microsoft.svg">
+                    </div>
+                    </div>
+                    <div class="policy">
+                        <a>Support</a>
+                        <a>Privacy</a>
+                        <a>Terms of Use</a>
+                        <a>License</a>
+                    </div>
                 </div>
             </div>
-            <div class="policy">
-                <a>Support</a>
-                <a>Privacy</a>
-                <a>Terms of Use</a>
-                <a>License</a>
-            </div>
-        </div>
-    </div>
-    
+    </div>   
 </body>
 </html>
